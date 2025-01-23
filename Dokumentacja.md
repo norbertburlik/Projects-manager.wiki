@@ -1,6 +1,6 @@
-Dokumentacja Aplikacji do Zarządzania Projektami
+# Dokumentacja Aplikacji do Zarządzania Projektami
 
-1. Wprowadzenie
+## 1. Wprowadzenie
 
 Aplikacja do zarządzania projektami została stworzona z myślą o prostocie i funkcjonalności, pozwalając na efektywne planowanie oraz organizację zadań. Główne funkcjonalności aplikacji obejmują:
 
@@ -14,9 +14,9 @@ Funkcję lokalizacji (mapa z adresem)
 
 Celem aplikacji jest wsparcie użytkowników w efektywnym zarządzaniu czasem i zasobami poprzez intuicyjny interfejs oraz integrację z kalendarzem systemowym.
 
-2. Wymagania systemowe
+## 2. Wymagania systemowe
 
-macOS
+### macOS
 
 Minimalna wersja systemu: macOS 12 Monterey
 
@@ -24,7 +24,7 @@ Procesor: Apple Silicon (M1 i nowsze) lub Intel
 
 Pamięć RAM: 4 GB
 
-Windows
+### Windows
 
 Minimalna wersja systemu: Windows 10
 
@@ -32,7 +32,7 @@ Procesor: Intel Core i3 lub nowszy
 
 Pamięć RAM: 4 GB
 
-3. Instrukcja instalacji
+## 3. Instrukcja instalacji
 
 Instalacja na macOS
 
@@ -50,7 +50,7 @@ Uruchom instalator i postępuj zgodnie z instrukcjami na ekranie.
 
 Po zakończeniu instalacji uruchom aplikację z menu Start lub pulpitu.
 
-4. Funkcjonalności aplikacji
+## 4. Funkcjonalności aplikacji
 
 Harmonogramy
 
@@ -78,9 +78,9 @@ Integracja z Google Maps API.
 
 W przyszłości: zaznaczanie lokalizacji na mapie.
 
-5. Technologia
+## 5. Technologia
 
-Użyte technologie
+### Użyte technologie
 
 Język programowania: Python z wykorzystaniem frameworka Qt lub Flutter (do wyboru).
 
@@ -88,15 +88,15 @@ Baza danych: SQLite (lokalna baza danych dla przechowywania informacji o projekt
 
 API: Google Maps API dla funkcji lokalizacji.
 
-Struktura projektu
+### Struktura projektu
 
 Backend: Obsługuje logikę biznesową i zarządzanie danymi.
 
 Frontend: Interfejs użytkownika z intuicyjnym designem i UX zaprojektowanym z myślą o prostocie.
 
-6. Plany rozwoju
+## 6. Plany rozwoju
 
-Funkcje planowane w przyszłości:
+### Funkcje planowane w przyszłości:
 
 Zaznaczanie lokalizacji na mapie.
 
@@ -104,7 +104,7 @@ Eksport i import danych projektów.
 
 Rozbudowa opcji współpracy zespołowej.
 
-Rozszerzenia UX:
+### Rozszerzenia UX:
 
 Personalizacja interfejsu.
 
@@ -116,6 +116,6 @@ Synchronizacja danych w chmurze.
 
 Rozszerzona integracja z aplikacjami firm trzecich (np. Slack, Trello).
 
-7. Kontakt i wsparcie
+## 7. Kontakt i wsparcie
 
 W przypadku pytań lub problemów prosimy o kontakt z naszym zespołem wsparcia poprzez e-mail: support@example.com.
